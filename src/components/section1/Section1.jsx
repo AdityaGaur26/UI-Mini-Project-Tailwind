@@ -2,11 +2,11 @@ import React from 'react'
 import Navber from './Navber'
 import Page1content from './Page1content'
 
-const section1 = () => {
+const section1 = (props) => {
   return (
     <div className='h-screen w-full'>
       <Navber/>
-      <Page1content/>
+      <Page1content users={props.users}/>
     </div>
   )
 }
