@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 const arrow = () => {
   return (
     <div>
-            <ArrowUpRight size={60} />
+            <ArrowUpRight size={50} />
 
         </div>
   )
